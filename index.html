@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>replit</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+  <div class="starting-page" id="starting-page">
+    <h1 class="title">Tic Tac Toe</h1>
+    <button onclick="chooseGameMode()" class="option-btn">Start</button>
+    <button onclick="openSetting()" class="option-btn">Setting</button>
+  </div>
+  <div class="starting-page game-mode" id="game-mode">
+    <h1 class="title">Select Mode</h1>
+    <button onclick="classic()" class="option-btn">Classic</button>
+    <button onclick="modern()" class="option-btn">Modern</button>
+    <div class="menu-btn-container">
+      <button onclick="closeGameMode()" class="menu-btn">Back</button>
+    </div>
+  </div>
+  <div class="game-board" id="game-board">
+    <input type="checkbox" class="squares" id="square1" data-checked="false" />
+    <input type="checkbox" class="squares" id="square2" data-checked="false" />
+    <input type="checkbox" class="squares" id="square3" data-checked="false" />
+    <input type="checkbox" class="squares" id="square4" data-checked="false" />
+    <input type="checkbox" class="squares" id="square5" data-checked="false" />
+    <input type="checkbox" class="squares" id="square6" data-checked="false" />
+    <input type="checkbox" class="squares" id="square7" data-checked="false" />
+    <input type="checkbox" class="squares" id="square8" data-checked="false" />
+    <input type="checkbox" class="squares" id="square9" data-checked="false" />
+  </div>
+  <div class="setting" id="setting">
+    <h1 class="title">Setting</h1>
+    <div class="setting-options">
+      <p class="setting-label" id="bg-color-label">Background Color:</p>
+      <input type="color" id="bg-color" value="#ffffff">
+    </div>
+    <div class="setting-options">
+      <p class="setting-label" id="text-color-label">Text Color:</p>
+      <input type="color" id="text-color" value="#000000">
+    </div>
+    <div class="setting-options">
+      <p class="setting-label" id="layout-color-label">Layout Color:</p>
+      <input type="color" id="layout-color" value="#ff0000">
+    </div>
+    <div class="setting-options">
+      <p class="setting-label" id="O-color-label">O's Color:</p>
+      <input type="color" id="O-color" value="#ffffff">
+    </div>
+    <div class="setting-options">
+      <p class="setting-label" id="O-bg-color-label">O's Background Color:</p>
+      <input type="color" id="O-bg-color" value="#ff0000">
+    </div>
+    <div class="setting-options">
+      <p class="setting-label" id="X-color-label">X's Color:</p>
+      <input type="color" id="X-color" value="#ffffff">
+    </div>
+    <div class="setting-options">
+      <p class="setting-label" id="X-bg-color-label">X's Background Color:</p>
+      <input type="color" id="X-bg-color" value="#008000">
+    </div>
+    <div class="menu-btn-container">
+      <button onclick="closeSetting()" class="menu-btn">Back To Menu</button>
+    </div>
+  </div>
+  <dialog data-modal>
+    <p class=" title" id="message"></p>
+    <div class="menu-btn-container">
+      <button onclick="closeGameBoard()" class="menu-btn">Back To Main Menu</button>
+    </div>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+
+</html>
