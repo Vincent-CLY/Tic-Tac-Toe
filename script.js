@@ -25,7 +25,11 @@ function resetGameBoard() {
 // Define function to start and choose game mode
 function chooseGameMode() {
   let gameMode = document.querySelector("#game-mode");
+  gameMode.classList.remove("hidden");
   gameMode.style.zIndex = "1";
+  let startingPage = document.querySelector("#starting-page");
+  startingPage.classList.add("hidden");
+  startingPage.style.zIndex = "-1";
 };
 
 // Define function for classic game mode
@@ -33,7 +37,11 @@ function classic() {
   resetGameBoard();
   let gameBoard = document.querySelector("#game-board");
   gameBoard.dataset.gameMode = "classic";
-  closeGameMode();
+  gameBoard.classList.remove("hidden");
+  gameBoard.style.zIndex = "1";
+  let gameMode = document.querySelector("#game-mode");
+  gameMode.classList.add("hidden");
+  gameMode.style.zIndex = "-1";
 }
 
 // Define function for modern game mode
@@ -41,25 +49,34 @@ function modern() {
   resetGameBoard();
   let gameBoard = document.querySelector("#game-board");
   gameBoard.dataset.gameMode = "modern";
-  closeGameMode();
+  gameBoard.classList.remove("hidden");
+  gameBoard.style.zIndex = "1";
+  let gameMode = document.querySelector("#game-mode");
+  gameMode.classList.add("hidden");
+  gameMode.style.zIndex = "-1";
 }
 
 // Define function to back to menu from game mode choosing
 function closeGameMode() {
   let gameMode = document.querySelector("#game-mode");
+  gameMode.classList.add("hidden");
   gameMode.style.zIndex = "-1";
+  let startingPage = document.querySelector("#starting-page");
+  startingPage.classList.remove("hidden");
+  startingPage.style.zIndex = "1";
 }
 
 // Define function to open the setting menu
 function openSetting() {
   let setting = document.querySelector("#setting");
-  setting.style.display = "flex";
+  setting.classList.remove("hidden");
   setting.style.zIndex = "1";
 };
 
 // Define function to close the setting menu
 function closeSetting() {
   let setting = document.querySelector("#setting");
+  setting.classList.add("hidden");
   setting.style.zIndex = "-1";
   // let startingPage = document.querySelector("#starting-page");
   // startingPage.style.zIndex = "1";
@@ -68,7 +85,11 @@ function closeSetting() {
 // Define function to close the game board
 function closeGameBoard() {
   let gameBoard = document.querySelector("#game-board");
+  gameBoard.classList.add("hidden");
   gameBoard.style.zIndex = "-1";
+  let startingPage = document.querySelector("#starting-page");
+  startingPage.classList.remove("hidden");
+  startingPage.style.zIndex = "1";
   let modal = document.querySelector("[data-modal]");
   modal.close();
   closeSetting();

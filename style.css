@@ -46,8 +46,8 @@ body {
   height: 100%;
 }
 
-.game-mode {
-  z-index: -1;
+.setting.hidden, .game-board.hidden, .hidden {
+  display: none;
 }
 
 .title {
@@ -75,11 +75,8 @@ body {
 } */
 
 .menu-btn-container {
-  display: flex;
   width: 100%;
   margin-top: 5%;
-  justify-content: center;
-  align-items: center;
 }
 
 .option-btn,

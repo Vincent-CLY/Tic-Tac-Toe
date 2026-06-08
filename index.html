@@ -14,15 +14,15 @@
     <button onclick="chooseGameMode()" class="option-btn">Start</button>
     <button onclick="openSetting()" class="option-btn">Setting</button>
   </div>
-  <div class="starting-page game-mode" id="game-mode">
+  <div class="starting-page hidden" id="game-mode">
     <h1 class="title">Select Mode</h1>
     <button onclick="classic()" class="option-btn">Classic</button>
     <button onclick="modern()" class="option-btn">Modern</button>
-    <div class="menu-btn-container">
+    <div class="menu-btn-container" id="back-btn">
       <button onclick="closeGameMode()" class="menu-btn">Back</button>
     </div>
   </div>
-  <div class="game-board" id="game-board">
+  <div class="game-board hidden" id="game-board">
     <input type="checkbox" class="squares" id="square1" data-checked="false" />
     <input type="checkbox" class="squares" id="square2" data-checked="false" />
     <input type="checkbox" class="squares" id="square3" data-checked="false" />
@@ -33,7 +33,7 @@
     <input type="checkbox" class="squares" id="square8" data-checked="false" />
     <input type="checkbox" class="squares" id="square9" data-checked="false" />
   </div>
-  <div class="setting" id="setting">
+  <div class="setting hidden" id="setting">
     <h1 class="title">Setting</h1>
     <div class="setting-options">
       <p class="setting-label" id="bg-color-label">Background Color:</p>
